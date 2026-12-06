@@ -33,7 +33,9 @@
         "min": "5.16.2.1.1"
       },
       "requires": {},
-      "tested_on": [],
+      "tested_on": [
+        "KindleOasis2"
+      ],
       "assets": {
         "armhf": {
           "url": "https://github.com/jinsihou19/primitive-kindle-catalog/releases/download/primitive-store-0.1.13/primitive-store-0.1.13-armhf.zip",
@@ -50,7 +52,9 @@
         "min": "5.16.2.1.1"
       },
       "requires": {},
-      "tested_on": [],
+      "tested_on": [
+        "KindleOasis2"
+      ],
       "assets": {
         "armhf": {
           "url": "https://github.com/jinsihou19/primitive-kindle-catalog/releases/download/primitive-store-0.1.12/primitive-store-0.1.12-armhf.zip",
