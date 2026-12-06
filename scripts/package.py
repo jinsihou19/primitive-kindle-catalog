@@ -14,7 +14,6 @@ ROOT = Path(__file__).resolve().parent.parent
 REPO = "https://github.com/jinsihou19/primitive-kindle-catalog"
 APPS = {
     "primitive-store": ("store", "Store.sh", "kl-store-app", "Primitive Store", "Browse and install Kindle apps"),
-    "store-hello": ("store-hello", "StoreHello.sh", "store-hello", "Store Hello", "A small test app with a saved greeting counter"),
 }
 FIRMWARE = {"min": "5.16.2.1.1"}
 

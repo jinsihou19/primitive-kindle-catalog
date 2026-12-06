@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "chess",
+  "dir": "chess",
+  "name": "Chess",
+  "subtitle": "Play chess on Kindle",
+  "developer": {
+    "name": "PrimitiveOS"
+  },
+  "categories": [
+    "games"
+  ],
+  "description": "Play chess on Kindle",
+  "repo": "https://github.com/PrimitiveOS/kindle-primitive-chess",
+  "licence": "PolyForm-Noncommercial-1.0.0",
+  "source": "hosted",
+  "icon": "icons/chess.png",
+  "screenshots": [],
+  "changes": {
+    "network": false,
+    "stops_kindle_ui": false,
+    "starts_at_boot": false,
+    "root_filesystem": false,
+    "hooks": false
+  },
+  "versions": [
+    {
+      "version": "0.1.1",
+      "date": "2026-12-07",
+      "notes": "Shared hard-float build verified on Oasis 2 and Paperwhite 3.",
+      "firmware": {
+        "min": "5.16.2.1.1"
+      },
+      "requires": {},
+      "tested_on": [
+        "KindleOasis2",
+        "KindlePaperwhite3"
+      ],
+      "assets": {
+        "armhf": {
+          "url": "https://github.com/jinsihou19/primitive-kindle-catalog/releases/download/armhf-library-2026-12-07/chess-0.1.1-armhf.zip",
+          "sha256": "330ffac523eabecd26c0fa3a7ab10753f3b45a5296801596a53da0e02497296e",
+          "size": 2771382
+        }
+      }
+    }
+  ]
+}

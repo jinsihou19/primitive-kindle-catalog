@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "snake",
+  "dir": "snake",
+  "name": "Snake",
+  "subtitle": "Guide the growing snake",
+  "developer": {
+    "name": "PrimitiveOS"
+  },
+  "categories": [
+    "games"
+  ],
+  "description": "Guide the growing snake",
+  "repo": "https://github.com/PrimitiveOS/kindle-primitive-snake",
+  "licence": "PolyForm-Noncommercial-1.0.0",
+  "source": "hosted",
+  "icon": "icons/snake.png",
+  "screenshots": [],
+  "changes": {
+    "network": false,
+    "stops_kindle_ui": false,
+    "starts_at_boot": false,
+    "root_filesystem": false,
+    "hooks": false
+  },
+  "versions": [
+    {
+      "version": "0.1.2",
+      "date": "2026-12-07",
+      "notes": "Shared hard-float build verified on Oasis 2 and Paperwhite 3.",
+      "firmware": {
+        "min": "5.16.2.1.1"
+      },
+      "requires": {},
+      "tested_on": [
+        "KindleOasis2",
+        "KindlePaperwhite3"
+      ],
+      "assets": {
+        "armhf": {
+          "url": "https://github.com/jinsihou19/primitive-kindle-catalog/releases/download/armhf-library-2026-12-07/snake-0.1.2-armhf.zip",
+          "sha256": "ad094189b58065fbbb897203b3f4ea1f5f2161bbc5b870062d3026a07d19fcf1",
+          "size": 2693364
+        }
+      }
+    }
+  ]
+}

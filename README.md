@@ -4,4 +4,4 @@ This repository publishes the personal Primitive Store catalog for Kindle Oasis 
 
 In the compatible Launcher, open Settings → Store → Catalog source and enter `jinsihou19/primitive-kindle-catalog`.
 
-The current pilot is Store Hello. Its updates replace the app files and keep the greeting counter and other user data.
+The catalog contains the 35 Primitive apps and games from the common Oasis 2 and Paperwhite 3 rollout. Each has its own armhf ZIP in the GitHub release. The Store uses those packages for fresh installs and keeps app data across Store-managed updates.

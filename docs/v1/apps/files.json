@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "files",
+  "dir": "files",
+  "name": "Files",
+  "subtitle": "Browse Kindle storage",
+  "developer": {
+    "name": "PrimitiveOS"
+  },
+  "categories": [
+    "utilities"
+  ],
+  "description": "Browse Kindle storage",
+  "repo": "https://github.com/PrimitiveOS/kindle-primitive-files",
+  "licence": "PolyForm-Noncommercial-1.0.0",
+  "source": "hosted",
+  "icon": "icons/files.png",
+  "screenshots": [],
+  "changes": {
+    "network": false,
+    "stops_kindle_ui": false,
+    "starts_at_boot": false,
+    "root_filesystem": false,
+    "hooks": false
+  },
+  "versions": [
+    {
+      "version": "0.1.5",
+      "date": "2026-12-07",
+      "notes": "Shared hard-float build verified on Oasis 2 and Paperwhite 3.",
+      "firmware": {
+        "min": "5.16.2.1.1"
+      },
+      "requires": {},
+      "tested_on": [
+        "KindleOasis2",
+        "KindlePaperwhite3"
+      ],
+      "assets": {
+        "armhf": {
+          "url": "https://github.com/jinsihou19/primitive-kindle-catalog/releases/download/armhf-library-2026-12-07/files-0.1.5-armhf.zip",
+          "sha256": "b7c9ddb01862c5dd12adee3d0011140afbef110444ef4cbb7cc399f2fab1b4dd",
+          "size": 2766885
+        }
+      }
+    }
+  ]
+}

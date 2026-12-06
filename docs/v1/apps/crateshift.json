@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "crateshift",
+  "dir": "crateshift",
+  "name": "Crate Shift",
+  "subtitle": "Push crates to their goals",
+  "developer": {
+    "name": "PrimitiveOS"
+  },
+  "categories": [
+    "games"
+  ],
+  "description": "Push crates to their goals",
+  "repo": "https://github.com/PrimitiveOS/kindle-primitive-crate-shift",
+  "licence": "PolyForm-Noncommercial-1.0.0",
+  "source": "hosted",
+  "icon": "icons/crateshift.png",
+  "screenshots": [],
+  "changes": {
+    "network": false,
+    "stops_kindle_ui": false,
+    "starts_at_boot": false,
+    "root_filesystem": false,
+    "hooks": false
+  },
+  "versions": [
+    {
+      "version": "0.1.4",
+      "date": "2026-12-07",
+      "notes": "Shared hard-float build verified on Oasis 2 and Paperwhite 3.",
+      "firmware": {
+        "min": "5.16.2.1.1"
+      },
+      "requires": {},
+      "tested_on": [
+        "KindleOasis2",
+        "KindlePaperwhite3"
+      ],
+      "assets": {
+        "armhf": {
+          "url": "https://github.com/jinsihou19/primitive-kindle-catalog/releases/download/armhf-library-2026-12-07/crateshift-0.1.4-armhf.zip",
+          "sha256": "7efe1f88999457b1d925702f8b286b5b6f8a8da5a16121c137b2b3c6711ef08a",
+          "size": 2724326
+        }
+      }
+    }
+  ]
+}

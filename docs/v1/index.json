@@ -1,13 +1,391 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-06",
+  "generated_at": "2026-12-07",
   "categories": [
+    {
+      "id": "games",
+      "name": "Games"
+    },
     {
       "id": "utilities",
       "name": "Utilities"
     }
   ],
   "apps": [
+    {
+      "id": "tidefork",
+      "dir": "tidefork",
+      "name": "2048",
+      "subtitle": "Merge tiles in 2048",
+      "categories": [
+        "games"
+      ],
+      "icon": "icons/tidefork.png",
+      "source": "hosted",
+      "latest_version": "0.1.4",
+      "arch": [
+        "armhf"
+      ],
+      "updated_at": "2026-12-07",
+      "listing": "apps/tidefork.json"
+    },
+    {
+      "id": "agenda",
+      "dir": "agenda",
+      "name": "Agenda",
+      "subtitle": "Calendar and upcoming events",
+      "categories": [
+        "utilities"
+      ],
+      "icon": "icons/agenda.png",
+      "source": "hosted",
+      "latest_version": "0.1.3",
+      "arch": [
+        "armhf"
+      ],
+      "updated_at": "2026-12-07",
+      "listing": "apps/agenda.json"
+    },
+    {
+      "id": "blocks",
+      "dir": "blocks",
+      "name": "Blocks",
+      "subtitle": "Falling-block puzzle",
+      "categories": [
+        "games"
+      ],
+      "icon": "icons/blocks.png",
+      "source": "hosted",
+      "latest_version": "0.1.1",
+      "arch": [
+        "armhf"
+      ],
+      "updated_at": "2026-12-07",
+      "listing": "apps/blocks.json"
+    },
+    {
+      "id": "calculator",
+      "dir": "calculator",
+      "name": "Calculator",
+      "subtitle": "Calculator and unit conversions",
+      "categories": [
+        "utilities"
+      ],
+      "icon": "icons/calculator.png",
+      "source": "hosted",
+      "latest_version": "0.1.5",
+      "arch": [
+        "armhf"
+      ],
+      "updated_at": "2026-12-07",
+      "listing": "apps/calculator.json"
+    },
+    {
+      "id": "cards",
+      "dir": "cards",
+      "name": "Cards",
+      "subtitle": "Study with flashcards",
+      "categories": [
+        "utilities"
+      ],
+      "icon": "icons/cards.png",
+      "source": "hosted",
+      "latest_version": "0.1.3",
+      "arch": [
+        "armhf"
+      ],
+      "updated_at": "2026-12-07",
+      "listing": "apps/cards.json"
+    },
+    {
+      "id": "cascade",
+      "dir": "cascade",
+      "name": "Cascade",
+      "subtitle": "Sliding-number puzzle",
+      "categories": [
+        "games"
+      ],
+      "icon": "icons/cascade.png",
+      "source": "hosted",
+      "latest_version": "0.1.1",
+      "arch": [
+        "armhf"
+      ],
+      "updated_at": "2026-12-07",
+      "listing": "apps/cascade.json"
+    },
+    {
+      "id": "chess",
+      "dir": "chess",
+      "name": "Chess",
+      "subtitle": "Play chess on Kindle",
+      "categories": [
+        "games"
+      ],
+      "icon": "icons/chess.png",
+      "source": "hosted",
+      "latest_version": "0.1.1",
+      "arch": [
+        "armhf"
+      ],
+      "updated_at": "2026-12-07",
+      "listing": "apps/chess.json"
+    },
+    {
+      "id": "crateshift",
+      "dir": "crateshift",
+      "name": "Crate Shift",
+      "subtitle": "Push crates to their goals",
+      "categories": [
+        "games"
+      ],
+      "icon": "icons/crateshift.png",
+      "source": "hosted",
+      "latest_version": "0.1.4",
+      "arch": [
+        "armhf"
+      ],
+      "updated_at": "2026-12-07",
+      "listing": "apps/crateshift.json"
+    },
+    {
+      "id": "crossword",
+      "dir": "crossword",
+      "name": "Crossword",
+      "subtitle": "Fill in a crossword",
+      "categories": [
+        "games"
+      ],
+      "icon": "icons/crossword.png",
+      "source": "hosted",
+      "latest_version": "0.1.1",
+      "arch": [
+        "armhf"
+      ],
+      "updated_at": "2026-12-07",
+      "listing": "apps/crossword.json"
+    },
+    {
+      "id": "dictionary",
+      "dir": "dictionary",
+      "name": "Dictionary",
+      "subtitle": "Look up words",
+      "categories": [
+        "utilities"
+      ],
+      "icon": "icons/dictionary.png",
+      "source": "hosted",
+      "latest_version": "0.1.4",
+      "arch": [
+        "armhf"
+      ],
+      "updated_at": "2026-12-07",
+      "listing": "apps/dictionary.json"
+    },
+    {
+      "id": "files",
+      "dir": "files",
+      "name": "Files",
+      "subtitle": "Browse Kindle storage",
+      "categories": [
+        "utilities"
+      ],
+      "icon": "icons/files.png",
+      "source": "hosted",
+      "latest_version": "0.1.5",
+      "arch": [
+        "armhf"
+      ],
+      "updated_at": "2026-12-07",
+      "listing": "apps/files.json"
+    },
+    {
+      "id": "focus",
+      "dir": "focus",
+      "name": "Focus",
+      "subtitle": "Time your focus sessions",
+      "categories": [
+        "utilities"
+      ],
+      "icon": "icons/focus.png",
+      "source": "hosted",
+      "latest_version": "0.1.2",
+      "arch": [
+        "armhf"
+      ],
+      "updated_at": "2026-12-07",
+      "listing": "apps/focus.json"
+    },
+    {
+      "id": "habits",
+      "dir": "habits",
+      "name": "Habits",
+      "subtitle": "Track daily habits",
+      "categories": [
+        "utilities"
+      ],
+      "icon": "icons/habits.png",
+      "source": "hosted",
+      "latest_version": "0.1.3",
+      "arch": [
+        "armhf"
+      ],
+      "updated_at": "2026-12-07",
+      "listing": "apps/habits.json"
+    },
+    {
+      "id": "hello",
+      "dir": "hello",
+      "name": "Hello",
+      "subtitle": "The original Kindle greeting app",
+      "categories": [
+        "utilities"
+      ],
+      "icon": "icons/hello.png",
+      "source": "hosted",
+      "latest_version": "0.1.2",
+      "arch": [
+        "armhf"
+      ],
+      "updated_at": "2026-12-07",
+      "listing": "apps/hello.json"
+    },
+    {
+      "id": "language-practice",
+      "dir": "language-practice",
+      "name": "Language Practice",
+      "subtitle": "Practice a language",
+      "categories": [
+        "utilities"
+      ],
+      "icon": "icons/language-practice.png",
+      "source": "hosted",
+      "latest_version": "0.1.2",
+      "arch": [
+        "armhf"
+      ],
+      "updated_at": "2026-12-07",
+      "listing": "apps/language-practice.json"
+    },
+    {
+      "id": "math-practice",
+      "dir": "math-practice",
+      "name": "Math Practice",
+      "subtitle": "Practice arithmetic",
+      "categories": [
+        "utilities"
+      ],
+      "icon": "icons/math-practice.png",
+      "source": "hosted",
+      "latest_version": "0.1.2",
+      "arch": [
+        "armhf"
+      ],
+      "updated_at": "2026-12-07",
+      "listing": "apps/math-practice.json"
+    },
+    {
+      "id": "memorypairs",
+      "dir": "memorypairs",
+      "name": "Memory Match",
+      "subtitle": "Find matching cards",
+      "categories": [
+        "games"
+      ],
+      "icon": "icons/memorypairs.png",
+      "source": "hosted",
+      "latest_version": "0.1.3",
+      "arch": [
+        "armhf"
+      ],
+      "updated_at": "2026-12-07",
+      "listing": "apps/memorypairs.json"
+    },
+    {
+      "id": "minesweeper",
+      "dir": "minesweeper",
+      "name": "Minesweeper",
+      "subtitle": "Find the mines",
+      "categories": [
+        "games"
+      ],
+      "icon": "icons/minesweeper.png",
+      "source": "hosted",
+      "latest_version": "0.1.1",
+      "arch": [
+        "armhf"
+      ],
+      "updated_at": "2026-12-07",
+      "listing": "apps/minesweeper.json"
+    },
+    {
+      "id": "music",
+      "dir": "music",
+      "name": "Music",
+      "subtitle": "Browse and play your music",
+      "categories": [
+        "utilities"
+      ],
+      "icon": "icons/music.png",
+      "source": "hosted",
+      "latest_version": "0.1.1",
+      "arch": [
+        "armhf"
+      ],
+      "updated_at": "2026-12-07",
+      "listing": "apps/music.json"
+    },
+    {
+      "id": "picturelogic",
+      "dir": "picturelogic",
+      "name": "Nonogram",
+      "subtitle": "Solve a picture by clues",
+      "categories": [
+        "games"
+      ],
+      "icon": "icons/picturelogic.png",
+      "source": "hosted",
+      "latest_version": "0.1.3",
+      "arch": [
+        "armhf"
+      ],
+      "updated_at": "2026-12-07",
+      "listing": "apps/picturelogic.json"
+    },
+    {
+      "id": "notes",
+      "dir": "notes",
+      "name": "Notes",
+      "subtitle": "Write and organize notes",
+      "categories": [
+        "utilities"
+      ],
+      "icon": "icons/notes.png",
+      "source": "hosted",
+      "latest_version": "0.1.3",
+      "arch": [
+        "armhf"
+      ],
+      "updated_at": "2026-12-07",
+      "listing": "apps/notes.json"
+    },
+    {
+      "id": "primitive-browser",
+      "dir": "browser",
+      "name": "Primitive Browser",
+      "subtitle": "Web browser for e-ink",
+      "categories": [
+        "utilities"
+      ],
+      "icon": "icons/primitive-browser.png",
+      "source": "hosted",
+      "latest_version": "0.3.0",
+      "arch": [
+        "armhf"
+      ],
+      "updated_at": "2026-12-07",
+      "listing": "apps/primitive-browser.json"
+    },
     {
       "id": "primitive-store",
       "dir": "store",
@@ -26,21 +404,225 @@
       "listing": "apps/primitive-store.json"
     },
     {
-      "id": "store-hello",
-      "dir": "store-hello",
-      "name": "Store Hello",
-      "subtitle": "A small test app with a saved greeting counter",
+      "id": "reader",
+      "dir": "reader",
+      "name": "Reader",
+      "subtitle": "Read EPUB, PDF and other books",
       "categories": [
         "utilities"
       ],
-      "icon": "icons/store-hello.png",
+      "icon": "icons/reader.png",
+      "source": "hosted",
+      "latest_version": "0.1.50",
+      "arch": [
+        "armhf"
+      ],
+      "updated_at": "2026-12-07",
+      "listing": "apps/reader.json"
+    },
+    {
+      "id": "reading-practice",
+      "dir": "reading-practice",
+      "name": "Reading Practice",
+      "subtitle": "Practice reading",
+      "categories": [
+        "utilities"
+      ],
+      "icon": "icons/reading-practice.png",
+      "source": "hosted",
+      "latest_version": "0.1.2",
+      "arch": [
+        "armhf"
+      ],
+      "updated_at": "2026-12-07",
+      "listing": "apps/reading-practice.json"
+    },
+    {
+      "id": "ships",
+      "dir": "ships",
+      "name": "Ships",
+      "subtitle": "Find and sink the fleet",
+      "categories": [
+        "games"
+      ],
+      "icon": "icons/ships.png",
       "source": "hosted",
       "latest_version": "0.1.1",
       "arch": [
         "armhf"
       ],
-      "updated_at": "2026-12-06",
-      "listing": "apps/store-hello.json"
+      "updated_at": "2026-12-07",
+      "listing": "apps/ships.json"
+    },
+    {
+      "id": "snake",
+      "dir": "snake",
+      "name": "Snake",
+      "subtitle": "Guide the growing snake",
+      "categories": [
+        "games"
+      ],
+      "icon": "icons/snake.png",
+      "source": "hosted",
+      "latest_version": "0.1.2",
+      "arch": [
+        "armhf"
+      ],
+      "updated_at": "2026-12-07",
+      "listing": "apps/snake.json"
+    },
+    {
+      "id": "solitaire",
+      "dir": "solitaire",
+      "name": "Solitaire",
+      "subtitle": "A single-player card game",
+      "categories": [
+        "games"
+      ],
+      "icon": "icons/solitaire.png",
+      "source": "hosted",
+      "latest_version": "0.1.2",
+      "arch": [
+        "armhf"
+      ],
+      "updated_at": "2026-12-07",
+      "listing": "apps/solitaire.json"
+    },
+    {
+      "id": "starship",
+      "dir": "starship",
+      "name": "Starship",
+      "subtitle": "A space game",
+      "categories": [
+        "games"
+      ],
+      "icon": "icons/starship.png",
+      "source": "hosted",
+      "latest_version": "0.1.3",
+      "arch": [
+        "armhf"
+      ],
+      "updated_at": "2026-12-07",
+      "listing": "apps/starship.json"
+    },
+    {
+      "id": "sudoku",
+      "dir": "sudoku",
+      "name": "Sudoku",
+      "subtitle": "Solve number grids",
+      "categories": [
+        "games"
+      ],
+      "icon": "icons/sudoku.png",
+      "source": "hosted",
+      "latest_version": "0.1.1",
+      "arch": [
+        "armhf"
+      ],
+      "updated_at": "2026-12-07",
+      "listing": "apps/sudoku.json"
+    },
+    {
+      "id": "switchyard",
+      "dir": "switchyard",
+      "name": "Switchyard",
+      "subtitle": "Dispatch trains",
+      "categories": [
+        "games"
+      ],
+      "icon": "icons/switchyard.png",
+      "source": "hosted",
+      "latest_version": "0.1.2",
+      "arch": [
+        "armhf"
+      ],
+      "updated_at": "2026-12-07",
+      "listing": "apps/switchyard.json"
+    },
+    {
+      "id": "tasks",
+      "dir": "tasks",
+      "name": "Tasks",
+      "subtitle": "Manage your to-do list",
+      "categories": [
+        "utilities"
+      ],
+      "icon": "icons/tasks.png",
+      "source": "hosted",
+      "latest_version": "0.1.3",
+      "arch": [
+        "armhf"
+      ],
+      "updated_at": "2026-12-07",
+      "listing": "apps/tasks.json"
+    },
+    {
+      "id": "primitive-terminal",
+      "dir": "terminal",
+      "name": "Terminal",
+      "subtitle": "A terminal for Kindle",
+      "categories": [
+        "utilities"
+      ],
+      "icon": "icons/primitive-terminal.png",
+      "source": "hosted",
+      "latest_version": "0.2.0",
+      "arch": [
+        "armhf"
+      ],
+      "updated_at": "2026-12-07",
+      "listing": "apps/primitive-terminal.json"
+    },
+    {
+      "id": "trailcarrier",
+      "dir": "trailcarrier",
+      "name": "Trail Carrier",
+      "subtitle": "Carry cargo along the trail",
+      "categories": [
+        "games"
+      ],
+      "icon": "icons/trailcarrier.png",
+      "source": "hosted",
+      "latest_version": "0.1.1",
+      "arch": [
+        "armhf"
+      ],
+      "updated_at": "2026-12-07",
+      "listing": "apps/trailcarrier.json"
+    },
+    {
+      "id": "primitive-viewer",
+      "dir": "viewer",
+      "name": "Viewer",
+      "subtitle": "View local documents and images",
+      "categories": [
+        "utilities"
+      ],
+      "icon": "icons/primitive-viewer.png",
+      "source": "hosted",
+      "latest_version": "0.1.2",
+      "arch": [
+        "armhf"
+      ],
+      "updated_at": "2026-12-07",
+      "listing": "apps/primitive-viewer.json"
+    },
+    {
+      "id": "words",
+      "dir": "words",
+      "name": "Words",
+      "subtitle": "Find words in the grid",
+      "categories": [
+        "games"
+      ],
+      "icon": "icons/words.png",
+      "source": "hosted",
+      "latest_version": "0.1.1",
+      "arch": [
+        "armhf"
+      ],
+      "updated_at": "2026-12-07",
+      "listing": "apps/words.json"
     }
   ]
 }

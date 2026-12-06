@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "starship",
+  "dir": "starship",
+  "name": "Starship",
+  "subtitle": "A space game",
+  "developer": {
+    "name": "PrimitiveOS"
+  },
+  "categories": [
+    "games"
+  ],
+  "description": "A space game",
+  "repo": "https://github.com/PrimitiveOS/kindle-primitive-starship",
+  "licence": "PolyForm-Noncommercial-1.0.0",
+  "source": "hosted",
+  "icon": "icons/starship.png",
+  "screenshots": [],
+  "changes": {
+    "network": false,
+    "stops_kindle_ui": false,
+    "starts_at_boot": false,
+    "root_filesystem": false,
+    "hooks": false
+  },
+  "versions": [
+    {
+      "version": "0.1.3",
+      "date": "2026-12-07",
+      "notes": "Shared hard-float build verified on Oasis 2 and Paperwhite 3.",
+      "firmware": {
+        "min": "5.16.2.1.1"
+      },
+      "requires": {},
+      "tested_on": [
+        "KindleOasis2",
+        "KindlePaperwhite3"
+      ],
+      "assets": {
+        "armhf": {
+          "url": "https://github.com/jinsihou19/primitive-kindle-catalog/releases/download/armhf-library-2026-12-07/starship-0.1.3-armhf.zip",
+          "sha256": "27668483c50897d4a4ed237f85ed7fe25a362fbb1db629a47d918e69af970333",
+          "size": 2717122
+        }
+      }
+    }
+  ]
+}

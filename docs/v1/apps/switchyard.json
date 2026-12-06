@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "switchyard",
+  "dir": "switchyard",
+  "name": "Switchyard",
+  "subtitle": "Dispatch trains",
+  "developer": {
+    "name": "PrimitiveOS"
+  },
+  "categories": [
+    "games"
+  ],
+  "description": "Dispatch trains",
+  "repo": "https://github.com/PrimitiveOS/kindle-primitive-switchyard",
+  "licence": "PolyForm-Noncommercial-1.0.0",
+  "source": "hosted",
+  "icon": "icons/switchyard.png",
+  "screenshots": [],
+  "changes": {
+    "network": false,
+    "stops_kindle_ui": false,
+    "starts_at_boot": false,
+    "root_filesystem": false,
+    "hooks": false
+  },
+  "versions": [
+    {
+      "version": "0.1.2",
+      "date": "2026-12-07",
+      "notes": "Shared hard-float build verified on Oasis 2 and Paperwhite 3.",
+      "firmware": {
+        "min": "5.16.2.1.1"
+      },
+      "requires": {},
+      "tested_on": [
+        "KindleOasis2",
+        "KindlePaperwhite3"
+      ],
+      "assets": {
+        "armhf": {
+          "url": "https://github.com/jinsihou19/primitive-kindle-catalog/releases/download/armhf-library-2026-12-07/switchyard-0.1.2-armhf.zip",
+          "sha256": "d9d5bad4f0462340778e2a3c341ccb790be996276e2b0b70fe128e01dad2fb95",
+          "size": 2714168
+        }
+      }
+    }
+  ]
+}

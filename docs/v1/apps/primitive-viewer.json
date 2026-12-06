@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "primitive-viewer",
+  "dir": "viewer",
+  "name": "Viewer",
+  "subtitle": "View local documents and images",
+  "developer": {
+    "name": "PrimitiveOS"
+  },
+  "categories": [
+    "utilities"
+  ],
+  "description": "View local documents and images",
+  "repo": "https://github.com/PrimitiveOS/kindle-primitive-viewer",
+  "licence": "PolyForm-Noncommercial-1.0.0",
+  "source": "hosted",
+  "icon": "icons/primitive-viewer.png",
+  "screenshots": [],
+  "changes": {
+    "network": false,
+    "stops_kindle_ui": false,
+    "starts_at_boot": false,
+    "root_filesystem": false,
+    "hooks": false
+  },
+  "versions": [
+    {
+      "version": "0.1.2",
+      "date": "2026-12-07",
+      "notes": "Shared hard-float build verified on Oasis 2 and Paperwhite 3.",
+      "firmware": {
+        "min": "5.16.2.1.1"
+      },
+      "requires": {},
+      "tested_on": [
+        "KindleOasis2",
+        "KindlePaperwhite3"
+      ],
+      "assets": {
+        "armhf": {
+          "url": "https://github.com/jinsihou19/primitive-kindle-catalog/releases/download/armhf-library-2026-12-07/primitive-viewer-0.1.2-armhf.zip",
+          "sha256": "98b9daa18afc3ed0e01697dd840ea4cee23281edd2aee7f645edb84e3552d187",
+          "size": 5024921
+        }
+      }
+    }
+  ]
+}

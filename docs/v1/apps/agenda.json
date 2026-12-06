@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "agenda",
+  "dir": "agenda",
+  "name": "Agenda",
+  "subtitle": "Calendar and upcoming events",
+  "developer": {
+    "name": "PrimitiveOS"
+  },
+  "categories": [
+    "utilities"
+  ],
+  "description": "Calendar and upcoming events",
+  "repo": "https://github.com/PrimitiveOS/kindle-primitive-agenda",
+  "licence": "PolyForm-Noncommercial-1.0.0",
+  "source": "hosted",
+  "icon": "icons/agenda.png",
+  "screenshots": [],
+  "changes": {
+    "network": false,
+    "stops_kindle_ui": false,
+    "starts_at_boot": false,
+    "root_filesystem": false,
+    "hooks": false
+  },
+  "versions": [
+    {
+      "version": "0.1.3",
+      "date": "2026-12-07",
+      "notes": "Shared hard-float build verified on Oasis 2 and Paperwhite 3.",
+      "firmware": {
+        "min": "5.16.2.1.1"
+      },
+      "requires": {},
+      "tested_on": [
+        "KindleOasis2",
+        "KindlePaperwhite3"
+      ],
+      "assets": {
+        "armhf": {
+          "url": "https://github.com/jinsihou19/primitive-kindle-catalog/releases/download/armhf-library-2026-12-07/agenda-0.1.3-armhf.zip",
+          "sha256": "e41c257d6e781ce091720ed54be50b61f0f1418ec389c20bb17744accf74622e",
+          "size": 2812309
+        }
+      }
+    }
+  ]
+}

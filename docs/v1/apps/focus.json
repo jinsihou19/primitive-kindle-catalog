@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "focus",
+  "dir": "focus",
+  "name": "Focus",
+  "subtitle": "Time your focus sessions",
+  "developer": {
+    "name": "PrimitiveOS"
+  },
+  "categories": [
+    "utilities"
+  ],
+  "description": "Time your focus sessions",
+  "repo": "https://github.com/PrimitiveOS/kindle-primitive-focus",
+  "licence": "PolyForm-Noncommercial-1.0.0",
+  "source": "hosted",
+  "icon": "icons/focus.png",
+  "screenshots": [],
+  "changes": {
+    "network": false,
+    "stops_kindle_ui": false,
+    "starts_at_boot": false,
+    "root_filesystem": false,
+    "hooks": false
+  },
+  "versions": [
+    {
+      "version": "0.1.2",
+      "date": "2026-12-07",
+      "notes": "Shared hard-float build verified on Oasis 2 and Paperwhite 3.",
+      "firmware": {
+        "min": "5.16.2.1.1"
+      },
+      "requires": {},
+      "tested_on": [
+        "KindleOasis2",
+        "KindlePaperwhite3"
+      ],
+      "assets": {
+        "armhf": {
+          "url": "https://github.com/jinsihou19/primitive-kindle-catalog/releases/download/armhf-library-2026-12-07/focus-0.1.2-armhf.zip",
+          "sha256": "3fd640cc7c6e7b6e34a7d5c192973bd84a78226ce088f49f05eeecf6d73352fc",
+          "size": 2756900
+        }
+      }
+    }
+  ]
+}

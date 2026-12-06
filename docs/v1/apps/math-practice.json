@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "math-practice",
+  "dir": "math-practice",
+  "name": "Math Practice",
+  "subtitle": "Practice arithmetic",
+  "developer": {
+    "name": "PrimitiveOS"
+  },
+  "categories": [
+    "utilities"
+  ],
+  "description": "Practice arithmetic",
+  "repo": "https://github.com/PrimitiveOS/kindle-primitive-math-practice",
+  "licence": "PolyForm-Noncommercial-1.0.0",
+  "source": "hosted",
+  "icon": "icons/math-practice.png",
+  "screenshots": [],
+  "changes": {
+    "network": false,
+    "stops_kindle_ui": false,
+    "starts_at_boot": false,
+    "root_filesystem": false,
+    "hooks": false
+  },
+  "versions": [
+    {
+      "version": "0.1.2",
+      "date": "2026-12-07",
+      "notes": "Shared hard-float build verified on Oasis 2 and Paperwhite 3.",
+      "firmware": {
+        "min": "5.16.2.1.1"
+      },
+      "requires": {},
+      "tested_on": [
+        "KindleOasis2",
+        "KindlePaperwhite3"
+      ],
+      "assets": {
+        "armhf": {
+          "url": "https://github.com/jinsihou19/primitive-kindle-catalog/releases/download/armhf-library-2026-12-07/math-practice-0.1.2-armhf.zip",
+          "sha256": "532f2ac392a71f93ed9b2eedfc8b85571aa0b6106dacda6df352a7e17639d3dc",
+          "size": 2733305
+        }
+      }
+    }
+  ]
+}

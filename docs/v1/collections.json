@@ -1,4 +1,54 @@
 {
   "schema": 1,
-  "collections": []
+  "collections": [
+    {
+      "id": "games",
+      "title": "Games",
+      "description": "Games for Kindle",
+      "apps": [
+        "blocks",
+        "cascade",
+        "chess",
+        "crateshift",
+        "crossword",
+        "memorypairs",
+        "minesweeper",
+        "picturelogic",
+        "ships",
+        "snake",
+        "solitaire",
+        "starship",
+        "sudoku",
+        "switchyard",
+        "tidefork",
+        "trailcarrier",
+        "words"
+      ]
+    },
+    {
+      "id": "utilities",
+      "title": "Utilities",
+      "description": "Tools for Kindle",
+      "apps": [
+        "agenda",
+        "calculator",
+        "cards",
+        "dictionary",
+        "files",
+        "focus",
+        "habits",
+        "hello",
+        "language-practice",
+        "math-practice",
+        "music",
+        "notes",
+        "primitive-browser",
+        "reader",
+        "reading-practice",
+        "tasks",
+        "primitive-terminal",
+        "primitive-viewer"
+      ]
+    }
+  ]
 }

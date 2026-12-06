@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "picturelogic",
+  "dir": "picturelogic",
+  "name": "Nonogram",
+  "subtitle": "Solve a picture by clues",
+  "developer": {
+    "name": "PrimitiveOS"
+  },
+  "categories": [
+    "games"
+  ],
+  "description": "Solve a picture by clues",
+  "repo": "https://github.com/PrimitiveOS/kindle-primitive-nonogram",
+  "licence": "PolyForm-Noncommercial-1.0.0",
+  "source": "hosted",
+  "icon": "icons/picturelogic.png",
+  "screenshots": [],
+  "changes": {
+    "network": false,
+    "stops_kindle_ui": false,
+    "starts_at_boot": false,
+    "root_filesystem": false,
+    "hooks": false
+  },
+  "versions": [
+    {
+      "version": "0.1.3",
+      "date": "2026-12-07",
+      "notes": "Shared hard-float build verified on Oasis 2 and Paperwhite 3.",
+      "firmware": {
+        "min": "5.16.2.1.1"
+      },
+      "requires": {},
+      "tested_on": [
+        "KindleOasis2",
+        "KindlePaperwhite3"
+      ],
+      "assets": {
+        "armhf": {
+          "url": "https://github.com/jinsihou19/primitive-kindle-catalog/releases/download/armhf-library-2026-12-07/picturelogic-0.1.3-armhf.zip",
+          "sha256": "17fb70c9086d9f64f7e14832691bb98f5634ffdf122eff5b6c78b91a95720436",
+          "size": 2713742
+        }
+      }
+    }
+  ]
+}
