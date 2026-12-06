@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "id": "primitive-store",
+  "dir": "store",
+  "name": "Primitive Store",
+  "subtitle": "Browse and install Kindle apps",
+  "developer": {
+    "name": "Primitive Kindle Catalog",
+    "url": "https://github.com/jinsihou19/primitive-kindle-catalog"
+  },
+  "categories": [
+    "utilities"
+  ],
+  "description": "Browse and install Kindle apps",
+  "repo": "https://github.com/jinsihou19/primitive-kindle-catalog",
+  "licence": "PolyForm-Noncommercial-1.0.0",
+  "source": "hosted",
+  "icon": "icons/primitive-store.png",
+  "screenshots": [],
+  "changes": {
+    "network": true,
+    "stops_kindle_ui": false,
+    "starts_at_boot": false,
+    "root_filesystem": false,
+    "hooks": false
+  },
+  "versions": [
+    {
+      "version": "0.1.11",
+      "date": "2026-12-06",
+      "notes": "Runtime support for Oasis 2 and Paperwhite 3 and a Launcher-selected catalog.",
+      "firmware": {
+        "min": "5.16.2.1.1"
+      },
+      "requires": {},
+      "tested_on": [],
+      "assets": {
+        "armhf": {
+          "url": "https://github.com/jinsihou19/primitive-kindle-catalog/releases/download/primitive-store-0.1.11/primitive-store-0.1.11-armhf.zip",
+          "sha256": "b76744fc05ebdd7edd093a54f24c358cb3253cdbf247c2a450a0fee23a5c8c1f",
+          "size": 3953001
+        }
+      }
+    }
+  ]
+}

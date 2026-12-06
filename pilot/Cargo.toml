@@ -1,0 +1,13 @@
+[package]
+name = "store-hello"
+version = "0.1.0"
+edition = "2021"
+license = "PolyForm-Noncommercial-1.0.0"
+
+[dependencies]
+primitive-app = { path = "../../primitive-launcher/tools/crates/primitive-app" }
+primitive-ui = { path = "../../primitive-launcher/tools/crates/primitive-ui" }
+
+[profile.release]
+lto = true
+codegen-units = 1
