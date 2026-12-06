@@ -44,5 +44,15 @@
         }
       }
     }
-  ]
+  ],
+  "translations": {
+    "zh-CN": {
+      "name": "数学练习",
+      "subtitle": "练习算术",
+      "description": "练习算术",
+      "version_notes": {
+        "0.1.2": "共用 armhf 版本已在 Oasis 2 和 Paperwhite 3 上验证。"
+      }
+    }
+  }
 }

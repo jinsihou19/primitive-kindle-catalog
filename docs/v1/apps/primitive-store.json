@@ -26,6 +26,23 @@
   },
   "versions": [
     {
+      "version": "0.1.12",
+      "date": "2026-12-07",
+      "notes": "Follows the Launcher language and recognizes existing library installations.",
+      "firmware": {
+        "min": "5.16.2.1.1"
+      },
+      "requires": {},
+      "tested_on": [],
+      "assets": {
+        "armhf": {
+          "url": "https://github.com/jinsihou19/primitive-kindle-catalog/releases/download/primitive-store-0.1.12/primitive-store-0.1.12-armhf.zip",
+          "sha256": "c5da688ce401933b5a7ef3c606cfde991bfdf2612e07efaa165b782a16f2f30c",
+          "size": 3986026
+        }
+      }
+    },
+    {
       "version": "0.1.11",
       "date": "2026-12-06",
       "notes": "Runtime support for Oasis 2 and Paperwhite 3 and a Launcher-selected catalog.",
@@ -44,5 +61,16 @@
         }
       }
     }
-  ]
+  ],
+  "translations": {
+    "zh-CN": {
+      "name": "应用商店",
+      "subtitle": "浏览和安装 Kindle 应用",
+      "description": "浏览和安装 Kindle 应用",
+      "version_notes": {
+        "0.1.12": "界面和应用目录跟随桌面语言，并识别已安装的应用。",
+        "0.1.11": "支持 Oasis 2、Paperwhite 3，以及在桌面设置中选择商店目录源。"
+      }
+    }
+  }
 }

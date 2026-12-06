@@ -44,5 +44,15 @@
         }
       }
     }
-  ]
+  ],
+  "translations": {
+    "zh-CN": {
+      "name": "海战",
+      "subtitle": "找出并击沉对方舰队",
+      "description": "找出并击沉对方舰队",
+      "version_notes": {
+        "0.1.1": "共用 armhf 版本已在 Oasis 2 和 Paperwhite 3 上验证。"
+      }
+    }
+  }
 }

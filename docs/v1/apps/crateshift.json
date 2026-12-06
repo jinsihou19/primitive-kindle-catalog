@@ -44,5 +44,15 @@
         }
       }
     }
-  ]
+  ],
+  "translations": {
+    "zh-CN": {
+      "name": "推箱子",
+      "subtitle": "把箱子推到目标位置",
+      "description": "把箱子推到目标位置",
+      "version_notes": {
+        "0.1.4": "共用 armhf 版本已在 Oasis 2 和 Paperwhite 3 上验证。"
+      }
+    }
+  }
 }

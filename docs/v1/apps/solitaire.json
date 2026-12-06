@@ -44,5 +44,15 @@
         }
       }
     }
-  ]
+  ],
+  "translations": {
+    "zh-CN": {
+      "name": "纸牌接龙",
+      "subtitle": "单人纸牌游戏",
+      "description": "单人纸牌游戏",
+      "version_notes": {
+        "0.1.2": "共用 armhf 版本已在 Oasis 2 和 Paperwhite 3 上验证。"
+      }
+    }
+  }
 }

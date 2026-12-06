@@ -396,11 +396,11 @@
       ],
       "icon": "icons/primitive-store.png",
       "source": "hosted",
-      "latest_version": "0.1.11",
+      "latest_version": "0.1.12",
       "arch": [
         "armhf"
       ],
-      "updated_at": "2026-12-06",
+      "updated_at": "2026-12-07",
       "listing": "apps/primitive-store.json"
     },
     {

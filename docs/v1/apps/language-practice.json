@@ -44,5 +44,15 @@
         }
       }
     }
-  ]
+  ],
+  "translations": {
+    "zh-CN": {
+      "name": "语言练习",
+      "subtitle": "练习外语",
+      "description": "练习外语",
+      "version_notes": {
+        "0.1.2": "共用 armhf 版本已在 Oasis 2 和 Paperwhite 3 上验证。"
+      }
+    }
+  }
 }

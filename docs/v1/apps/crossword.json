@@ -44,5 +44,15 @@
         }
       }
     }
-  ]
+  ],
+  "translations": {
+    "zh-CN": {
+      "name": "纵横填字",
+      "subtitle": "根据提示完成字谜",
+      "description": "根据提示完成字谜",
+      "version_notes": {
+        "0.1.1": "共用 armhf 版本已在 Oasis 2 和 Paperwhite 3 上验证。"
+      }
+    }
+  }
 }

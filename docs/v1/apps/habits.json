@@ -44,5 +44,15 @@
         }
       }
     }
-  ]
+  ],
+  "translations": {
+    "zh-CN": {
+      "name": "习惯",
+      "subtitle": "记录每天的习惯",
+      "description": "记录每天的习惯",
+      "version_notes": {
+        "0.1.3": "共用 armhf 版本已在 Oasis 2 和 Paperwhite 3 上验证。"
+      }
+    }
+  }
 }

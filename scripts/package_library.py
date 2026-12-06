@@ -11,6 +11,7 @@ import subprocess
 from contextlib import ExitStack
 from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
+from catalog_text import add_translation
 
 from package import FIRMWARE, REPO, ROOT, json_text, png
 
@@ -183,6 +184,7 @@ def package_app(app, checksum, bundles, tag, release_date, output, site):
                 raise ValueError(f"Bump the version for changed bytes: {app_id} {version}")
             if item["version"] != version:
                 listing["versions"].append(item)
+    add_translation(listing)
     old_path.write_text(json_text(listing))
     card = dict(id=app_id, dir=module, name=title, subtitle=subtitle, categories=[category],
                 icon=icon, source="hosted", latest_version=version, arch=["armhf"],

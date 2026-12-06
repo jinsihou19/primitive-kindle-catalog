@@ -9,6 +9,7 @@ import struct
 import zlib
 from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
+from catalog_text import add_translation
 
 ROOT = Path(__file__).resolve().parent.parent
 REPO = "https://github.com/jinsihou19/primitive-kindle-catalog"
@@ -85,18 +86,17 @@ def catalog(args, name, subtitle, asset):
                    source="hosted", icon=icon, screenshots=[],
                    changes=dict(network=args.app == "primitive-store", stops_kindle_ui=False,
                                 starts_at_boot=False, root_filesystem=False, hooks=False), versions=versions)
+    add_translation(listing)
     listing_path.write_text(json_text(listing))
     index_path = docs / "index.json"
     index = json.loads(index_path.read_text())
     index["generated_at"] = args.date
-    index["categories"] = [{"id": "utilities", "name": "Utilities"}]
     cards = [card for card in index["apps"] if card["id"] != args.app]
     cards.append(dict(id=args.app, dir=directory, name=name, subtitle=subtitle, categories=["utilities"],
                       icon=icon, source="hosted", latest_version=args.version, arch=["armhf"],
                       updated_at=args.date, listing=f"apps/{args.app}.json"))
-    index["apps"] = sorted(cards, key=lambda card: card["id"])
+    index["apps"] = sorted(cards, key=lambda card: card["name"].casefold())
     index_path.write_text(json_text(index))
-    (docs / "collections.json").write_text(json_text({"schema": 1, "collections": []}))
 
 
 def main():

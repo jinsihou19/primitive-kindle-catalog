@@ -44,5 +44,15 @@
         }
       }
     }
-  ]
+  ],
+  "translations": {
+    "zh-CN": {
+      "name": "计算器",
+      "subtitle": "进行计算和单位换算",
+      "description": "进行计算和单位换算",
+      "version_notes": {
+        "0.1.5": "共用 armhf 版本已在 Oasis 2 和 Paperwhite 3 上验证。"
+      }
+    }
+  }
 }

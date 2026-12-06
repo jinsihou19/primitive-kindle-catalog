@@ -44,5 +44,15 @@
         }
       }
     }
-  ]
+  ],
+  "translations": {
+    "zh-CN": {
+      "name": "待办事项",
+      "subtitle": "管理待办清单",
+      "description": "管理待办清单",
+      "version_notes": {
+        "0.1.3": "共用 armhf 版本已在 Oasis 2 和 Paperwhite 3 上验证。"
+      }
+    }
+  }
 }
