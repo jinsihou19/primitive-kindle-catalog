@@ -35,7 +35,7 @@
       ],
       "icon": "icons/store-hello.png",
       "source": "hosted",
-      "latest_version": "0.1.0",
+      "latest_version": "0.1.1",
       "arch": [
         "armhf"
       ],

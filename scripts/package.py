@@ -53,8 +53,11 @@ def archive(args, directory, entry, binary):
     destination.mkdir(exist_ok=True)
     top = f"{args.app}-{args.version}"
     output = destination / f"{top}-armhf.zip"
+    tools_license = ROOT.parent / "primitive-launcher/tools/LICENSE-POLYFORM"
+    notices = [line for line in tools_license.read_bytes().splitlines() if line.startswith(b"Required Notice:")]
+    licence = args.licence.read_bytes() + b"\n" + b"\n".join(notices) + b"\n"
     files = {"manifest.json": (json_text(manifest).encode(), 0o644),
-             "LICENSE": (args.licence.read_bytes(), 0o644), **payload}
+             "LICENSE": (licence, 0o644), **payload}
     with ZipFile(output, "w") as zip_file:
         for path, (data, mode) in files.items():
             member = ZipInfo(f"{top}/{path}")
