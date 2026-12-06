@@ -24,6 +24,23 @@
       ],
       "updated_at": "2026-12-06",
       "listing": "apps/primitive-store.json"
+    },
+    {
+      "id": "store-hello",
+      "dir": "store-hello",
+      "name": "Store Hello",
+      "subtitle": "A small test app with a saved greeting counter",
+      "categories": [
+        "utilities"
+      ],
+      "icon": "icons/store-hello.png",
+      "source": "hosted",
+      "latest_version": "0.1.0",
+      "arch": [
+        "armhf"
+      ],
+      "updated_at": "2026-12-06",
+      "listing": "apps/store-hello.json"
     }
   ]
 }
