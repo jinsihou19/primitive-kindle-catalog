@@ -26,6 +26,23 @@
   },
   "versions": [
     {
+      "version": "0.1.13",
+      "date": "2026-12-07",
+      "notes": "Finishes localization of update, installation, and removal dialogs.",
+      "firmware": {
+        "min": "5.16.2.1.1"
+      },
+      "requires": {},
+      "tested_on": [],
+      "assets": {
+        "armhf": {
+          "url": "https://github.com/jinsihou19/primitive-kindle-catalog/releases/download/primitive-store-0.1.13/primitive-store-0.1.13-armhf.zip",
+          "sha256": "3f4c23ef14cddcc4af652e3bdf7c838d7e68491895348d97f98888dd5bd5cc9b",
+          "size": 3988213
+        }
+      }
+    },
+    {
       "version": "0.1.12",
       "date": "2026-12-07",
       "notes": "Follows the Launcher language and recognizes existing library installations.",
@@ -68,6 +85,7 @@
       "subtitle": "浏览和安装 Kindle 应用",
       "description": "浏览和安装 Kindle 应用",
       "version_notes": {
+        "0.1.13": "补齐更新、安装和移除对话框的中英文显示。",
         "0.1.12": "界面和应用目录跟随桌面语言，并识别已安装的应用。",
         "0.1.11": "支持 Oasis 2、Paperwhite 3，以及在桌面设置中选择商店目录源。"
       }

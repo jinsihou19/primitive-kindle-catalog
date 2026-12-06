@@ -50,6 +50,8 @@ NOTES = {
         "共用 armhf 版本已在 Oasis 2 和 Paperwhite 3 上验证。",
     "Follows the Launcher language and recognizes existing library installations.":
         "界面和应用目录跟随桌面语言，并识别已安装的应用。",
+    "Finishes localization of update, installation, and removal dialogs.":
+        "补齐更新、安装和移除对话框的中英文显示。",
 }
 
 
